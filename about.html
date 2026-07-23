@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Us | SmartBus</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.about-container {
+  padding: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e88e5;
+}
+
+.about-container p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.about-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-card h3 {
+  color: #1e88e5;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🚌 SmartBus</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="buses.html">Buses</a>
+    <a href="routes.html">Routes</a>
+    <a href="tracking.html">Live Tracking</a>
+    <a href="booking.html">Book Ticket</a>
+    <a href="about.html">About</a>
+    <a href="login.html" class="btn">Login</a>
+  </nav>
+</header>
+
+<!-- ABOUT SECTION -->
+<section class="about-container">
+  <h1>About SmartBus</h1>
+
+  <p>
+    SmartBus is a modern web-based platform designed to simplify public and private
+    bus transportation by integrating real-time bus tracking, online ticket booking,
+    and route management into a single system. The goal of SmartBus is to enhance
+    passenger convenience, reduce waiting time, and provide accurate travel
+    information.
+  </p>
+
+  <p>
+    In traditional bus systems, passengers often face uncertainty regarding bus
+    arrival times, seat availability, and route details. SmartBus solves these
+    challenges by offering live bus location updates, transparent booking systems,
+    and easy access to trip-related information.
+  </p>
+
+  <div class="about-grid">
+    <div class="about-card">
+      <h3>🎯 Our Mission</h3>
+      <p>
+        To provide a reliable, user-friendly, and intelligent bus tracking and
+        booking system that improves the overall public transport experience.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>👁 Our Vision</h3>
+      <p>
+        To become a smart transportation solution by integrating real-time data,
+        automation, and future AI-based features for public transport systems.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>⚙ Technology Used</h3>
+      <p>
+        HTML, CSS, JavaScript, OpenStreetMap, Leaflet.js, and scalable backend-ready
+        architecture for future expansion.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SmartBus | Real-Time Bus Tracking & Booking System</p>
+</footer>
+
+</body>
+</html>

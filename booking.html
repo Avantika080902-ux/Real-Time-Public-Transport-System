@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Book Ticket | SmartBus</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.booking-container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.booking-container h1 {
+  text-align: center;
+  color: #1e88e5;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+select, input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.summary {
+  background: #f4f6f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-top: 25px;
+}
+
+.summary p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.book-btn {
+  width: 100%;
+  margin-top: 25px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.book-btn:hover {
+  background: #1565c0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🚌 SmartBus</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="buses.html">Buses</a>
+    <a href="routes.html">Routes</a>
+    <a href="tracking.html">Live Tracking</a>
+    <a href="booking.html">Book Ticket</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- BOOKING FORM -->
+<div class="booking-container">
+  <h1>Bus Ticket Booking</h1>
+
+  <div class="form-group">
+    <label>Select Bus</label>
+    <select id="bus" onchange="updateFare()">
+      <option value="">-- Select Bus --</option>
+      <option value="Express|500">Express AC</option>
+      <option value="Sleeper|800">Sleeper Coach</option>
+      <option value="Non-AC|300">Non-AC Bus</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>From</label>
+    <select id="from">
+      <option>Delhi</option>
+      <option>Jaipur</option>
+      <option>Agra</option>
+      <option>Lucknow</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>To</label>
+    <select id="to">
+      <option>Jaipur</option>
+      <option>Delhi</option>
+      <option>Agra</option>
+      <option>Lucknow</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label>Date of Journey</label>
+    <input type="date" id="date">
+  </div>
+
+  <div class="form-group">
+    <label>Number of Seats</label>
+    <input type="number" id="seats" min="1" max="6" value="1" onchange="updateFare()">
+  </div>
+
+  <!-- SUMMARY -->
+  <div class="summary">
+    <p><strong>Bus Type:</strong> <span id="busType">-</span></p>
+    <p><strong>Total Fare:</strong> ₹ <span id="totalFare">0</span></p>
+  </div>
+
+  <button class="book-btn" onclick="bookTicket()">Confirm Booking</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SmartBus | Secure Online Booking</p>
+</footer>
+
+<script src="js/booking.js"></script>
+</body>
+</html>

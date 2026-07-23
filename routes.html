@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bus Routes | SmartBus</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.routes-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.routes-container h1 {
+  text-align: center;
+  color: #1e88e5;
+  margin-bottom: 30px;
+}
+
+/* Route Cards */
+.route-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.route-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.route-header h3 {
+  color: #333;
+}
+
+.route-info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 15px;
+  gap: 15px;
+}
+
+.route-info div {
+  background: #f4f6f9;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.track-btn {
+  margin-top: 20px;
+  display: inline-block;
+  background: #1e88e5;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🚌 SmartBus</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="buses.html">Buses</a>
+    <a href="routes.html">Routes</a>
+    <a href="tracking.html">Live Tracking</a>
+    <a href="booking.html">Book Ticket</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- ROUTES -->
+<section class="routes-container">
+  <h1>Available Bus Routes</h1>
+
+  <!-- Route 1 -->
+  <div class="route-card">
+    <div class="route-header">
+      <h3>Delhi → Jaipur</h3>
+      <strong>₹500</strong>
+    </div>
+
+    <div class="route-info">
+      <div>
+        <strong>Distance</strong>
+        <p>280 km</p>
+      </div>
+      <div>
+        <strong>Duration</strong>
+        <p>5 Hours</p>
+      </div>
+      <div>
+        <strong>Buses</strong>
+        <p>AC / Non-AC</p>
+      </div>
+      <div>
+        <strong>Trips/Day</strong>
+        <p>12</p>
+      </div>
+    </div>
+
+    <a href="tracking.html" class="track-btn">Track Bus</a>
+  </div>
+
+  <!-- Route 2 -->
+  <div class="route-card">
+    <div class="route-header">
+      <h3>Delhi → Agra</h3>
+      <strong>₹300</strong>
+    </div>
+
+    <div class="route-info">
+      <div><strong>Distance</strong><p>230 km</p></div>
+      <div><strong>Duration</strong><p>4 Hours</p></div>
+      <div><strong>Buses</strong><p>AC / Sleeper</p></div>
+      <div><strong>Trips/Day</strong><p>10</p></div>
+    </div>
+
+    <a href="tracking.html" class="track-btn">Track Bus</a>
+  </div>
+
+  <!-- Route 3 -->
+  <div class="route-card">
+    <div class="route-header">
+      <h3>Lucknow → Kanpur</h3>
+      <strong>₹200</strong>
+    </div>
+
+    <div class="route-info">
+      <div><strong>Distance</strong><p>90 km</p></div>
+      <div><strong>Duration</strong><p>2 Hours</p></div>
+      <div><strong>Buses</strong><p>Non-AC</p></div>
+      <div><strong>Trips/Day</strong><p>15</p></div>
+    </div>
+
+    <a href="tracking.html" class="track-btn">Track Bus</a>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SmartBus | Route & Trip Management</p>
+</footer>
+
+</body>
+</html>

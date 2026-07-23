@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Buses | SmartBus</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+.buses-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.buses-container h1 {
+  text-align: center;
+  color: #1e88e5;
+  margin-bottom: 30px;
+}
+
+.bus-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.bus-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bus-card h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.bus-info p {
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.bus-tags {
+  margin-top: 12px;
+}
+
+.bus-tags span {
+  display: inline-block;
+  background: #e3f2fd;
+  color: #1e88e5;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 14px;
+  margin-right: 5px;
+}
+
+.bus-actions {
+  margin-top: 20px;
+}
+
+.bus-actions a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 8px 15px;
+  background: #1e88e5;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🚌 SmartBus</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="buses.html">Buses</a>
+    <a href="routes.html">Routes</a>
+    <a href="tracking.html">Live Tracking</a>
+    <a href="booking.html">Book Ticket</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<!-- BUS LIST -->
+<section class="buses-container">
+  <h1>Available Buses</h1>
+
+  <div class="bus-grid">
+
+    <!-- Bus 1 -->
+    <div class="bus-card">
+      <h3>Express AC</h3>
+      <div class="bus-info">
+        <p><strong>Bus Number:</strong> DL-01-AC-1234</p>
+        <p><strong>Type:</strong> AC Seater</p>
+        <p><strong>Capacity:</strong> 45 Seats</p>
+        <p><strong>Route:</strong> Delhi → Jaipur</p>
+      </div>
+
+      <div class="bus-tags">
+        <span>WiFi</span>
+        <span>Charging</span>
+        <span>AC</span>
+      </div>
+
+      <div class="bus-actions">
+        <a href="booking.html">Book Now</a>
+        <a href="tracking.html">Track</a>
+      </div>
+    </div>
+
+    <!-- Bus 2 -->
+    <div class="bus-card">
+      <h3>Sleeper Coach</h3>
+      <div class="bus-info">
+        <p><strong>Bus Number:</strong> RJ-14-SL-5678</p>
+        <p><strong>Type:</strong> Sleeper</p>
+        <p><strong>Capacity:</strong> 36 Beds</p>
+        <p><strong>Route:</strong> Delhi → Agra</p>
+      </div>
+
+      <div class="bus-tags">
+        <span>Sleeper</span>
+        <span>Blanket</span>
+        <span>Charging</span>
+      </div>
+
+      <div class="bus-actions">
+        <a href="booking.html">Book Now</a>
+        <a href="tracking.html">Track</a>
+      </div>
+    </div>
+
+    <!-- Bus 3 -->
+    <div class="bus-card">
+      <h3>Non-AC Express</h3>
+      <div class="bus-info">
+        <p><strong>Bus Number:</strong> UP-32-NA-9087</p>
+        <p><strong>Type:</strong> Non-AC</p>
+        <p><strong>Capacity:</strong> 50 Seats</p>
+        <p><strong>Route:</strong> Lucknow → Kanpur</p>
+      </div>
+
+      <div class="bus-tags">
+        <span>Affordable</span>
+        <span>Comfort</span>
+      </div>
+
+      <div class="bus-actions">
+        <a href="booking.html">Book Now</a>
+        <a href="tracking.html">Track</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 SmartBus | Bus Information Module</p>
+</footer>
+
+</body>
+</html>
